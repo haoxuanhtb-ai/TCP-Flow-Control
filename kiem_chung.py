@@ -1,7 +1,4 @@
-"""T5. Mô hình đối chiếu độc lập, Python 3. Không yêu cầu Tkinter hay mạng.
-Chạy bằng python3 kiem_chung.py. CSV được ghi cạnh tệp chương trình.
-Không dùng tùy chọn -O vì phép kiểm tra sử dụng assert.
-"""
+
 from pathlib import Path
 import csv
 
